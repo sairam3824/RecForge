@@ -1,0 +1,38 @@
+[
+  {
+    "email": "admin@recforge.dev",
+    "full_name": "RecForge Admin",
+    "password": "RecForge123!",
+    "preferred_genres": ["Sci-Fi", "Thriller", "Drama"],
+    "is_admin": true
+  },
+  {
+    "email": "maya@recforge.dev",
+    "full_name": "Maya Chen",
+    "password": "RecForge123!",
+    "preferred_genres": ["Sci-Fi", "Mystery", "Thriller"],
+    "is_admin": false
+  },
+  {
+    "email": "leo@recforge.dev",
+    "full_name": "Leo Martins",
+    "password": "RecForge123!",
+    "preferred_genres": ["Adventure", "Fantasy", "Action"],
+    "is_admin": false
+  },
+  {
+    "email": "nora@recforge.dev",
+    "full_name": "Nora Singh",
+    "password": "RecForge123!",
+    "preferred_genres": ["Drama", "Romance", "Comedy"],
+    "is_admin": false
+  },
+  {
+    "email": "evan@recforge.dev",
+    "full_name": "Evan Brooks",
+    "password": "RecForge123!",
+    "preferred_genres": ["Crime", "Mystery", "Thriller"],
+    "is_admin": false
+  }
+]
+
