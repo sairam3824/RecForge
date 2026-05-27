@@ -20,4 +20,4 @@ coverage/
 apps/api/.venv/
 apps/api/alembic/__pycache__/
 data/processed/artifacts/
-
+.git.bak/
