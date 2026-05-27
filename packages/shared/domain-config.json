@@ -1,0 +1,12 @@
+{
+  "defaultDomain": "movie",
+  "supportedDomains": ["movie", "product", "article"],
+  "homeRails": [
+    "top_picks",
+    "because_you_liked",
+    "trending_now",
+    "new_for_you"
+  ],
+  "experimentVariants": ["A", "B", "C"]
+}
+
