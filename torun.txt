@@ -1,0 +1,72 @@
+RecForge - How To Run
+=====================
+
+1. Open a terminal in the project root:
+
+cd "/Users/sairammaruri/Desktop/new project/recommandation"
+
+2. Create the env file if it does not already exist:
+
+cp .env.example .env
+
+3. Start the application stack:
+
+docker compose -f infra/docker-compose.yml up --build
+
+4. In a second terminal, seed demo data:
+
+cd "/Users/sairammaruri/Desktop/new project/recommandation"
+docker compose -f infra/docker-compose.yml exec api python apps/api/scripts/seed_demo.py
+
+5. Train recommendation artifacts:
+
+cd "/Users/sairammaruri/Desktop/new project/recommandation"
+docker compose -f infra/docker-compose.yml exec api python apps/api/scripts/train_models.py
+
+6. Open the app:
+
+Web UI:
+http://localhost:3100
+
+API Docs:
+http://localhost:8000/docs
+
+Health Check:
+http://localhost:8000/health
+
+Demo Login Credentials
+======================
+
+Admin:
+admin@recforge.dev
+RecForge123!
+
+User:
+maya@recforge.dev
+RecForge123!
+
+User:
+leo@recforge.dev
+RecForge123!
+
+Useful Commands
+===============
+
+Stop the stack:
+docker compose -f infra/docker-compose.yml down
+
+Restart API:
+docker compose -f infra/docker-compose.yml restart api
+
+Restart Web:
+docker compose -f infra/docker-compose.yml restart web
+
+Run backend tests:
+pytest apps/api/tests
+
+Run frontend tests inside Docker:
+docker compose -f infra/docker-compose.yml exec web npm test
+
+Run frontend typecheck inside Docker:
+docker compose -f infra/docker-compose.yml exec web npm run typecheck
+
